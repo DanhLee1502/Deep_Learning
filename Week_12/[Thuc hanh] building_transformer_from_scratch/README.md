@@ -1,11 +1,11 @@
-**Mã hóa vị trí (Chương 13, 14):** Cài đặt positional encoding bằng NumPy và Keras, trực quan hóa ma trận mã hóa.
+**Mã hóa vị trí:** Cài đặt positional encoding bằng NumPy và Keras, trực quan hóa ma trận mã hóa.
 
-**Attention (Chương 15, 16):** Cài đặt scaled dot-product attention và multi-head attention.
+**Attention:** Cài đặt scaled dot-product attention và multi-head attention.
 
-**Encoder và Decoder (Chương 17, 18):** Xây dựng các lớp Feed Forward, Add & Norm, Encoder và Decoder.
+**Encoder và Decoder:** Xây dựng các lớp Feed Forward, Add & Norm, Encoder và Decoder.
 
-**Mô hình hoàn chỉnh (Chương 19):** Tạo padding mask, look-ahead mask và ghép thành Transformer.
+**Mô hình hoàn chỉnh:** Tạo padding mask, look-ahead mask và ghép thành Transformer.
 
-**Huấn luyện (Chương 20, 21):** Chia dữ liệu 80/10/10, huấn luyện 20 epoch và vẽ đồ thị loss.
+**Huấn luyện:** Chia dữ liệu 80/10/10, huấn luyện 20 epoch và vẽ đồ thị loss.
 
-**Dịch câu (Chương 22):** Dịch thử các câu trong tập kiểm thử và nhận xét.
+**Dịch câu:** Dịch thử các câu trong tập kiểm thử và nhận xét.
